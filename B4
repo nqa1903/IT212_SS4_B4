@@ -1,0 +1,36 @@
+Phương án B
+
+Giải thích lý do lựa chọn
+
+Phương án B là lựa chọn tối ưu vì phản hồi rất cụ thể, nêu rõ vấn đề và yêu cầu kỹ thuật cần AI thực hiện.
+
+Chỉ rõ nguyên nhân khiến chương trình chậm: thuật toán đệ quy có độ phức tạp O(2ⁿ) nên dễ bị treo khi n = 50.
+Xác định rõ thuật toán cần sử dụng: Dynamic Programming (Tabulation hoặc Memoization).
+Đưa ra mục tiêu tối ưu cụ thể: giảm độ phức tạp thời gian xuống O(N) và độ phức tạp không gian O(1) hoặc O(N).
+Ràng buộc giữ nguyên kiểu trả về long, giúp AI không thay đổi thiết kế của hàm.
+
+Đây là cách áp dụng đúng kỹ thuật Iterative Prompting: sau khi đánh giá kết quả ban đầu, người dùng chỉ ra điểm chưa đạt và bổ sung các yêu cầu kỹ thuật rõ ràng để AI cải thiện lời giải.
+
+Nhược điểm của phương án A
+
+Phương án A chỉ nói:
+
+"Code chạy chậm quá, viết lại bằng thuật toán khác tối ưu hơn giúp tôi."
+
+Nhược điểm:
+
+Không chỉ rõ thuật toán cần sử dụng.
+Không nêu mục tiêu về độ phức tạp thời gian và không gian.
+Không có ràng buộc kỹ thuật như giữ nguyên kiểu trả về.
+
+Hệ quả: AI có thể đưa ra nhiều cách tối ưu khác nhau nhưng không đúng mong muốn hoặc chưa đạt hiệu năng tốt nhất.
+
+Nhược điểm của phương án C
+
+Phương án C yêu cầu sử dụng Java Stream API và xử lý song song (parallel).
+
+Nhược điểm:
+
+Không giải quyết nguyên nhân gốc rễ là thuật toán đệ quy có độ phức tạp O(2ⁿ).
+Việc dùng Parallel Stream không làm giảm độ phức tạp thuật toán mà còn có thể tăng chi phí tạo luồng và đồng bộ.
+Không đúng mục tiêu của bài toán, vì Fibonacci cần tối ưu bằng Dynamic Programming, không phải bằng xử lý song song.
